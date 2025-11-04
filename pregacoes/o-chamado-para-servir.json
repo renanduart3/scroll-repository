@@ -1,0 +1,20 @@
+{
+  "id": "o-chamado-para-servir",
+  "title": "O Chamado para Servir",
+  "description": "Uma pregação sobre O Chamado para Servir.",
+  "author": "pastor-carlos-mendes",
+  "date": "2024-07-01",
+  "tags": ["fé", "jesus", "salvação"],
+  "progress": 0,
+  "content_file": "o-chamado-para-servir.md",
+  "featured": false,
+  "reading_time": 20,
+  "difficulty": "intermediario",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

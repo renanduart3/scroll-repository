@@ -1,0 +1,21 @@
+{
+  "id": "perigos-das-praticas-ocultistas",
+  "title": "Perigos das Práticas Ocultistas",
+  "description": "Um estudo sobre Perigos das Práticas Ocultistas.",
+  "category": "ocultismo",
+  "author": "pastor-joao-silva",
+  "date": "2024-07-01",
+  "tags": ["alerta", "discernimento", "verdade"],
+  "progress": 0,
+  "content_file": "perigos-das-praticas-ocultistas.md",
+  "featured": false,
+  "reading_time": 25,
+  "difficulty": "intermediario",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

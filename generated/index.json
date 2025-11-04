@@ -1,13 +1,13 @@
 {
-  "version": "1.0.0.2",
-  "buildDate": "2025-11-01T03:21:16.098Z",
+  "version": "1.0.0.4",
+  "buildDate": "2025-11-04T00:08:21.632Z",
   "content": {
-    "estudos": 14,
-    "pregacoes": 2,
+    "estudos": 54,
+    "pregacoes": 51,
     "atualidades": 2,
-    "devocionais": 2,
+    "devocionais": 32,
     "authors": 5,
     "tags": 14
   },
-  "lastUpdated": "2025-11-01T03:21:16.099Z"
+  "lastUpdated": "2025-11-04T00:08:21.633Z"
 }

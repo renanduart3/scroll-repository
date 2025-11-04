@@ -1,0 +1,21 @@
+{
+  "id": "abraao-a-jornada-da-fe",
+  "title": "Abraão: A Jornada da Fé",
+  "description": "Um estudo sobre Abraão: A Jornada da Fé.",
+  "category": "pessoas-da-biblia",
+  "author": "dra-maria-santos",
+  "date": "2024-07-01",
+  "tags": ["biblia", "historia", "fe"],
+  "progress": 0,
+  "content_file": "abraao-a-jornada-da-fe.md",
+  "featured": false,
+  "reading_time": 25,
+  "difficulty": "intermediario",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

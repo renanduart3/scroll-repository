@@ -1,0 +1,20 @@
+{
+  "id": "a-forca-da-igreja-unida",
+  "title": "A Força da Igreja Unida",
+  "description": "Uma pregação sobre A Força da Igreja Unida.",
+  "author": "pastor-carlos-mendes",
+  "date": "2024-07-01",
+  "tags": ["fé", "jesus", "salvação"],
+  "progress": 0,
+  "content_file": "a-forca-da-igreja-unida.md",
+  "featured": false,
+  "reading_time": 20,
+  "difficulty": "intermediario",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

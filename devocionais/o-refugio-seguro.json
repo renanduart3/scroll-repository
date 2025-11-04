@@ -1,0 +1,20 @@
+{
+  "id": "o-refugio-seguro",
+  "title": "O Refúgio Seguro",
+  "description": "Um devocional sobre O Refúgio Seguro.",
+  "author": "equipe-palavra-viva",
+  "date": "2024-07-01",
+  "tags": ["paz", "confiança", "esperança"],
+  "progress": 0,
+  "content_file": "o-refugio-seguro.md",
+  "featured": false,
+  "reading_time": 5,
+  "difficulty": "iniciante",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

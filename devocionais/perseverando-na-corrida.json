@@ -1,0 +1,20 @@
+{
+  "id": "perseverando-na-corrida",
+  "title": "Perseverando na Corrida",
+  "description": "Um devocional sobre Perseverando na Corrida.",
+  "author": "equipe-palavra-viva",
+  "date": "2024-07-01",
+  "tags": ["paz", "confiança", "esperança"],
+  "progress": 0,
+  "content_file": "perseverando-na-corrida.md",
+  "featured": false,
+  "reading_time": 5,
+  "difficulty": "iniciante",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}

@@ -1,0 +1,20 @@
+{
+  "id": "servindo-com-excelencia",
+  "title": "Servindo com Excelência",
+  "description": "Uma pregação sobre Servindo com Excelência.",
+  "author": "pastor-carlos-mendes",
+  "date": "2024-07-01",
+  "tags": ["fé", "jesus", "salvação"],
+  "progress": 0,
+  "content_file": "servindo-com-excelencia.md",
+  "featured": false,
+  "reading_time": 20,
+  "difficulty": "intermediario",
+  "bible_references": [],
+  "related_studies": [],
+  "version": "1.0.0",
+  "last_updated": "2024-07-01T10:00:00Z",
+  "status": "published",
+  "views": 0,
+  "favorites": 0
+}
